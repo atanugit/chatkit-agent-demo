@@ -1,0 +1,9 @@
+{
+  "buildCommand": "npm run frontend:build",
+  "outputDirectory": "frontend/dist",
+  "framework": "vite",
+  "env": {
+    "OPENAI_API_KEY": "@openai_api_key",
+    "VITE_CHATKIT_WORKFLOW_ID": "@vite_chatkit_workflow_id"
+  }
+}
